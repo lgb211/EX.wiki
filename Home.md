@@ -1,9 +1,11 @@
 Welcome to the EX wiki!
 ## 연습장!
 
-*리스트 1 
+*Hello World 예제를 Eclipse에서 Git Hub에 연결하기 
 
-*리스트 2 
+*입력받은 값으로 구구단 출력하기
 
 
+1. 
+2.
 
